@@ -45,6 +45,6 @@
 ## Related Documents
 
 - [Handoff Documentation](HANDOFF.md)
-- [Risk Register](Risk Register.md)
+- [Risk Register](Risk%20Register.md)
 - [Metrics & EVM Report](METRICS-EVM-REPORT.md)
 - [Executive Status Report](EXECUTIVE-STATUS-REPORT.md)
