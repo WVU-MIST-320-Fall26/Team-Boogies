@@ -29,7 +29,8 @@ Only work that met the Definition of Done (DoD) is counted as completed.
 
 ### Burn-Up Chart
 
-![Burn-up chart from GitHub Projects Insights](images/burnup-chart.png)
+<img width="420" height="336" alt="image" src="https://github.com/user-attachments/assets/fbf93681-45e9-4e3f-a0c8-f8ab76133fd9" />
+
 
 **Reading the chart:** A burn-up chart tracks two lines:
 
