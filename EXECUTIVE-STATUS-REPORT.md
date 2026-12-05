@@ -39,8 +39,7 @@
 |---|---|---|---|---|---|---|---|
 | $190,667 | $190,667 | $146,250 | **0.77** | **0.77** | **$372,859** | $182,192 | **-$86,859** |
 
-- **Schedule variance (-$44,417):** The team's pace is steady, but the original plan assumed nearly double that pace.
-- **Cost variance (-$44,417):** The projected overrun is more than 3 times the $26,000 contingency reserve. Finishing on budget would require 47% higher efficiency on the remaining work (TCPI 1.47), which is not realistic.
+- **Schedule (SPI 0.77):** The project is 77% as far along as planned (51% complete vs. 67% expected). The team's pace is steady, but the original plan assumed nearly double that pace.- **Cost variance (-$44,417):** The projected overrun is more than 3 times the $26,000 contingency reserve. Finishing on budget would require 47% higher efficiency on the remaining work (TCPI 1.47), which is not realistic.
 
 ---
 
